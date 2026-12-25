@@ -1,0 +1,12 @@
+class Solution {
+public:
+    int bulbSwitch(int n) {
+        return sqrt(n);
+    }
+};
+
+
+only even no. of times toggle will stay off and odd no. of times toggled bulbs will stay on and non perfect squares make pairs so even no. of times toggled
+and perfect squares dont have even no. of multiplicands 
+and the answers will only be the perfect squares between 1 and n 
+and to calc perfect squares just do sqrt(n)
